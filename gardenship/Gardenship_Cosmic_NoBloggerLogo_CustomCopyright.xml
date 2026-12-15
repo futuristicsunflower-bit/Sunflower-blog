@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true'
+      expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale'
+      xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/></title>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <link href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Montserrat:wght@400;500;600&amp;family=Parisienne&amp;display=swap' rel='stylesheet'/>
+  <b:skin><![CDATA[
+    :root {
+      --night: #10152f;
+      --night2: #1d2145;
+      --gold: #d9ad62;
+      --gold-light: #f5dfaa;
+      --pink: #e7a9c5;
+      --paper: rgba(18, 15, 48, .88);
+      --ink: #f7eaf7;
+      --line: rgba(217,173,98,.58);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: #090d2b;
+      background-image: url('https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/gardenship/assets/galaxy-background.svg');
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: 100% auto;
+      background-attachment: fixed;
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: 14px;
+    }
+    a { color: #f0c7e4; text-decoration: none; }
+    a:hover { color: #f5dfaa; }
+    .site-shell { max-width: 1440px; margin: 0 auto; padding: 18px 22px 34px; }
+    .banner-frame {
+      border: 2px solid var(--gold);
+      border-radius: 22px 22px 8px 8px;
+      overflow: hidden;
+      background: var(--night);
+      box-shadow: 0 0 0 4px rgba(217,173,98,.12), 0 12px 35px rgba(0,0,0,.35);
+    }
+    .banner-frame .section, .banner-frame .widget { margin: 0; }
+    .banner-frame img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+    .banner-frame .Header h1, .banner-frame .Header .title { color: var(--gold-light); font-family: 'Cormorant Garamond',serif; }
+    .banner-frame .Header .description { color: #fff0dc; }
+    .top-nav {
+      margin: 14px 0 20px;
+      padding: 10px 12px;
+      text-align: center;
+      background: linear-gradient(90deg, #252044, #49304f, #252044);
+      border: 1px solid var(--gold);
+      border-radius: 28px;
+      box-shadow: 0 5px 16px rgba(0,0,0,.22);
+    }
+    .top-nav .widget { margin: 0; }
+    .top-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 7px 22px; }
+    .top-nav li { display: inline-block; }
+    .top-nav a { color: #fff1d2; font-family: 'Cormorant Garamond',serif; font-size: 18px; font-weight: 600; }
+    .top-nav a:hover { color: var(--pink); }
+    .page-grid { display: grid; grid-template-columns: minmax(180px, .82fr) minmax(0, 2.15fr) minmax(180px, .82fr); gap: 18px; align-items: start; }
+    .side-panel, .main-panel {
+      min-width: 0;
+      color: #f8edf8;
+      background: rgba(20, 16, 52, .88);
+      border: 1px solid rgba(217,173,98,.78);
+      border-radius: 18px;
+      padding: 15px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.32);
+      backdrop-filter: blur(5px);
+    }
+    .side-panel { background: rgba(31, 22, 65, .88); }
+    .side-panel .widget, .main-panel .widget { color: #f8edf8; }
+    .side-panel a, .main-panel a { color: #f4c9e6; }
+    .side-panel .widget-title, .side-panel h2, .main-panel .widget-title { color: #f5dba5; }
+    /* Hide Blogger's attribution badge/logo. A custom copyright footer is shown below. */
+    .Attribution, .widget.Attribution, #Attribution1, .Attribution1 {
+      display: none !important; visibility: hidden !important;
+      height: 0 !important; width: 0 !important; overflow: hidden !important;
+    }
+    .widget { margin: 0 0 18px; }
+    .widget:last-child { margin-bottom: 0; }
+    .widget-title, .widget h2 {
+      margin: 0 0 12px; padding: 0 0 8px;
+      color: #f5dba5; font-family: 'Cormorant Garamond',serif;
+      font-size: 22px; font-weight: 700; border-bottom: 1px solid var(--line);
+    }
+    .main-panel .Blog { margin: 0; }
+    .main-panel .post-outer, .main-panel .post {
+      margin: 0 0 22px; padding: 0 0 20px; border-bottom: 1px solid var(--line);
+    }
+    .main-panel h3.post-title, .main-panel .post-title {
+      color: #f5dba5; font-family: 'Cormorant Garamond',serif;
+      font-size: 28px; line-height: 1.15;
+    }
+    .main-panel .post-body { line-height: 1.8; }
+    .main-panel .post-body img { max-width: 100%; height: auto; border-radius: 18px 18px 5px 5px; }
+    .main-panel .post-body blockquote {
+      border-left: 3px solid var(--gold); margin: 16px 0; padding: 8px 16px;
+      background: rgba(95, 48, 91, .28);
+    }
+    .main-panel .blog-pager a, .main-panel .blog-pager-newer-link, .main-panel .blog-pager-older-link {
+      display: inline-block; padding: 8px 14px; border: 1px solid var(--gold);
+      border-radius: 22px; color: #f5dba5; background: rgba(95, 48, 91, .28);
+    }
+    .site-footer {
+      margin-top: 20px; padding: 18px; text-align: center; color: #f8e8c8;
+      background: linear-gradient(90deg, #252044, #49304f, #252044);
+      border: 1px solid var(--gold); border-radius: 12px; line-height: 1.7;
+    }
+    .site-footer a { color: var(--gold-light); }
+    .side-panel img { max-width: 100%; height: auto; }
+    /* Keep Blogger's native post-sharing controls compact. */
+    .post-share-buttons, .post-share-buttons .sharing, .post-share-buttons .sharing-button,
+    .post-share-buttons .sharing-platform-button { font-size: 12px !important; }
+    .post-share-buttons .sharing-button, .post-share-buttons .sharing-platform-button {
+      width: 28px !important; height: 28px !important; min-width: 28px !important;
+      padding: 3px !important; border-radius: 50% !important;
+    }
+    .post-share-buttons svg, .post-share-buttons .svg-icon-24 {
+      width: 18px !important; height: 18px !important; max-width: 18px !important; max-height: 18px !important;
+    }
+    .Profile .widget-content img, .LinkList .widget-content img { display: none !important; }
+    .Profile .widget-content li, .LinkList .widget-content li { margin: 5px 0; }
+    @media (max-width: 1000px) {
+      .page-grid { display: flex; flex-direction: column; }
+      .left-sidebar, .main-panel, .right-sidebar { width: 100%; }
+    }
+    @media (max-width: 768px) {
+      body { background-position: center top; background-size: 100% auto; background-attachment: scroll; background-repeat: repeat-y; }
+    }
+    @media (max-width: 650px) {
+      .site-shell { padding: 8px; }
+      .side-panel, .main-panel { padding: 13px; }
+      .site-footer { font-size: 12px; }
+      .top-nav a { font-size: 16px; }
+      .main-panel h3.post-title, .main-panel .post-title { font-size: 24px; }
+    }
+  ]]></b:skin>
+  <b:template-skin><![CDATA[
+    body#layout .page-grid { display: block; }
+    body#layout .page-grid > div { display: block; width: auto; margin: 10px 0; }
+    body#layout .section { margin: 8px 0; padding: 8px; border: 1px dashed #b99a65; }
+    body#layout .section h4 { color: #49304f; }
+  ]]></b:template-skin>
+</head>
+<body>
+  <div class='site-shell'>
+    <header class='banner-frame'>
+      <b:section id='header' class='header' name='Banner / Header' maxwidgets='1' showaddelement='yes'>
+        <b:widget id='Header1' type='Header' version='2' locked='false' title='Gardenship: Flora’s Secret' visible='true'/>
+      </b:section>
+    </header>
+    <nav class='top-nav' aria-label='Main navigation'>
+      <b:section id='navigation' class='navigation' name='Top Navigation' maxwidgets='2' showaddelement='yes'>
+        <b:widget id='PageList1' type='PageList' version='2' locked='false' title='Menu' visible='true'/>
+      </b:section>
+    </nav>
+    <div class='page-grid'>
+      <aside class='side-panel left-sidebar'>
+        <b:section id='leftsidebar' class='sidebar' name='Left Sidebar' showaddelement='yes'>
+          <b:widget id='HTML1' type='HTML' version='2' locked='false' title='About Gardenship' visible='true'/>
+          <b:widget id='Label1' type='Label' version='2' locked='false' title='Categories' visible='true'/>
+          <b:widget id='BlogArchive1' type='BlogArchive' version='2' locked='false' title='Archive' visible='true'/>
+        </b:section>
+      </aside>
+      <main class='main-panel'>
+        <b:section id='main' class='main' name='Main Blog Posts' showaddelement='no'>
+          <b:widget id='Blog1' type='Blog' version='2' locked='true' title='Blog Posts' visible='true'/>
+        </b:section>
+      </main>
+      <aside class='side-panel right-sidebar'>
+        <b:section id='rightsidebar' class='sidebar' name='Right Sidebar' showaddelement='yes'>
+          <b:widget id='HTML2' type='HTML' version='2' locked='false' title='Tips &amp; Tricks' visible='true'/>
+          <b:widget id='LinkList1' type='LinkList' version='2' locked='false' title='Garden Lounge' visible='true'/>
+          <b:widget id='HTML3' type='HTML' version='2' locked='false' title='VIP Followers' visible='true'/>
+        </b:section>
+      </aside>
+    </div>
+    <footer class='site-footer'>
+      <div>© 2026 Gardenship: Flora's Secret. Todos los derechos reservados.</div>
+      <div>Creado con cariño para amantes de las flores y la naturaleza.</div>
+    </footer>
+  </div>
+</body>
+</html>
