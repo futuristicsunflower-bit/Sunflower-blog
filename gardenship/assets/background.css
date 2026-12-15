@@ -1,0 +1,22 @@
+/* Gardenship cosmic background
+   Paste these rules into the Blogger theme CSS inside the body rule,
+   or import this stylesheet from your theme.
+*/
+body {
+  background-color: #090d2b;
+  background-image: url("https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/gardenship/assets/galaxy-background.svg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-position: center center;
+    background-size: cover;
+    background-attachment: scroll;
+    background-repeat: no-repeat;
+  }
+}
