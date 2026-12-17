@@ -127,7 +127,21 @@
     }
     .Profile .widget-content img, .LinkList .widget-content img { display: none !important; }
     .Profile .widget-content li, .LinkList .widget-content li { margin: 5px 0; }
-    @media (max-width: 1000px) {
+
+    /* A Sunflower's Universe illustrated navigation */
+    #asu-menu, #asu-menu * { box-sizing: border-box; }
+    #asu-menu { width: 100%; margin: 14px auto 20px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; padding: 10px 12px; background: linear-gradient(90deg, #252044, #49304f, #252044); border: 1px solid var(--gold); border-radius: 28px; box-shadow: 0 5px 16px rgba(0,0,0,.22); }
+    #asu-menu .asu-item { position: relative; flex: 0 1 17%; min-width: 125px; max-width: 210px; text-align: center; }
+    #asu-menu .asu-link, #asu-menu summary { display: block; cursor: pointer; list-style: none; text-decoration: none; }
+    #asu-menu summary::-webkit-details-marker { display: none; }
+    #asu-menu img { display: block; width: 100%; height: auto; object-fit: contain; transition: transform .22s ease, filter .22s ease; }
+    #asu-menu a:hover img, #asu-menu summary:hover img, #asu-menu a:focus-visible img, #asu-menu summary:focus-visible img { transform: translateY(-3px) scale(1.035); filter: drop-shadow(0 0 9px #ed36a8); }
+    #asu-menu a:focus-visible, #asu-menu summary:focus-visible { outline: 2px solid #f6d5e8; outline-offset: 4px; border-radius: 16px; }
+    #asu-menu .asu-submenu { position: absolute; z-index: 9999; top: 88%; left: 50%; transform: translateX(-50%); display: none; min-width: 235px; padding: 12px; background: #24101f; border: 2px solid #d6a04c; border-radius: 15px; box-shadow: 0 9px 26px #0009; }
+    #asu-menu details[open] .asu-submenu { display: grid; gap: 8px; }
+    #asu-menu .asu-submenu a { display: block; padding: 10px 13px; border-radius: 9px; background: #8f145c; color: #fff0f8; text-decoration: none; font: 600 14px Cambria, serif; text-align: left; transition: background .2s ease, transform .2s ease; }
+    #asu-menu .asu-submenu a:hover { background: #c51b83; transform: translateX(3px); }
+\n    @media (max-width: 1000px) {
       .page-grid { display: flex; flex-direction: column; }
       .left-sidebar, .main-panel, .right-sidebar { width: 100%; }
     }
@@ -138,7 +152,7 @@
       .site-shell { padding: 8px; }
       .side-panel, .main-panel { padding: 13px; }
       .site-footer { font-size: 12px; }
-      .top-nav a { font-size: 16px; }
+      .top-nav a { font-size: 16px; }\n      #asu-menu { gap: 7px; }\n      #asu-menu .asu-item { flex-basis: 29%; min-width: 92px; }
       .main-panel h3.post-title, .main-panel .post-title { font-size: 24px; }
     }
   ]]></b:skin>
@@ -156,11 +170,63 @@
         <b:widget id='Header1' type='Header' version='2' locked='false' title='Gardenship: Flora’s Secret' visible='true'/>
       </b:section>
     </header>
-    <nav class='top-nav' aria-label='Main navigation'>
-      <b:section id='navigation' class='navigation' name='Top Navigation' maxwidgets='2' showaddelement='yes'>
-        <b:widget id='PageList1' type='PageList' version='2' locked='false' title='Menu' visible='true'/>
-      </b:section>
+    <nav id='asu-menu' aria-label="Menú principal de A Sunflower's Universe">
+      <div class='asu-item'>
+        <a class='asu-link' href='https://a-sunflower-s-universe.blogspot.com/p/sobre-el-blog.html' aria-label='Sobre el blog'>
+          <img src='https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/01-sobre-el-blog.png' alt='Sobre el blog'/>
+        </a>
+      </div>
+      <div class='asu-item'>
+        <details>
+          <summary aria-label='Abrir Mi universo'>
+            <img src='https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/02-mi-universo.png' alt='Mi universo'/>
+          </summary>
+          <div class='asu-submenu'>
+            <a href='https://a-sunflower-s-universe.blogspot.com/p/arte-y-creatividad.html'>⭐️ Arte y creatividad</a>
+            <a href='https://a-sunflower-s-universe.blogspot.com/p/peliculas-series-y-dibujos-animados.html'>⭐️ Cine y animación</a>
+            <a href='https://a-sunflower-s-universe.blogspot.com/p/libros.html'>⭐️ Libros</a>
+            <a href='https://a-sunflower-s-universe.blogspot.com/p/recomendaciones.html'>⭐️ Recomendaciones</a>
+          </div>
+        </details>
+      </div>
+      <div class='asu-item'>
+        <a class='asu-link' href='https://a-sunflower-s-universe.blogspot.com/' aria-label='Inicio'>
+          <img src='https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/03-inicio.png' alt='Inicio'/>
+        </a>
+      </div>
+      <div class='asu-item'>
+        <a class='asu-link' href='https://a-sunflower-s-universe.blogspot.com/p/las-catacumbas-de-mi-ser.html' aria-label='Las catacumbas de mi ser'>
+          <img src='https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/04-las-catacumbas-de-mi-ser.png' alt='Las catacumbas de mi ser'/>
+        </a>
+      </div>
+      <div class='asu-item'>
+        <a class='asu-link' href='https://a-sunflower-s-universe.blogspot.com/p/sobre-mi.html' aria-label='Sobre mí'>
+          <img src='https://raw.githubusercontent.com/futuristicsunflower-bit/Sunflower-blog/main/05-sobre-mi.png' alt='Sobre mí'/>
+        </a>
+      </div>
     </nav>
+    <script type='text/javascript'>
+      <![CDATA[
+      (function() {
+        var menu = document.getElementById('asu-menu');
+        if (!menu || menu.getAttribute('data-ready') === 'true') return;
+        menu.setAttribute('data-ready', 'true');
+        document.addEventListener('click', function(event) {
+          if (!menu.contains(event.target)) {
+            var opened = menu.querySelectorAll('details[open]');
+            for (var i = 0; i < opened.length; i++) opened[i].removeAttribute('open');
+          }
+        });
+        var links = menu.querySelectorAll('.asu-submenu a');
+        for (var j = 0; j < links.length; j++) {
+          links[j].addEventListener('click', function() {
+            var details = this.closest('details');
+            if (details) details.removeAttribute('open');
+          });
+        }
+      })();
+      ]]>
+    </script>
     <div class='page-grid'>
       <aside class='side-panel left-sidebar'>
         <b:section id='leftsidebar' class='sidebar' name='Left Sidebar' showaddelement='yes'>
